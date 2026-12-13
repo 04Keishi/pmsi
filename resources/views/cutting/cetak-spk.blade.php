@@ -27,7 +27,8 @@
     <div class="max-w-xl mx-auto bg-white p-8 border-2 border-black">
         <div class="flex justify-between items-start border-b-2 border-black pb-4">
             <div>
-                <h1 class="text-xl font-bold uppercase">PT Agra Kreasi Widyatama</h1>
+                <img src="{{ asset('images/arga-kreasi-widyatama.webp') }}" alt="Logo Arga Kreasi Widyatama" class="mb-2 h-14 w-20 object-contain object-left">
+                <h1 class="text-xl font-bold uppercase">PT Arga Kreasi Widyatama</h1>
                 <p class="text-sm text-gray-600">Surat Perintah Kerja (SPK) Produksi</p>
                 <p class="mt-2 text-lg font-mono font-bold">{{ $pesanan->kode_spk }}</p>
             </div>
